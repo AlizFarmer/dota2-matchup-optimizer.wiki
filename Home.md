@@ -4,7 +4,7 @@
 A Python application that helps Dota 2 players make optimal draft picks by analyzing hero matchups and counter relationships using efficient data structures and algorithms.
 
 ## Author
-[Your Name]  
+Alireza Zarezadeh 
 Module: COM5013 Algorithms & Data Structures  
 Academic Year: 2024-2025
 
