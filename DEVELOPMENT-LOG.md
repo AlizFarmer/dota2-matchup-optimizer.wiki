@@ -1,7 +1,7 @@
 # Development Log
 
 ## Phase 1: Foundation (Completed)
-**Date**: 27/11/2025  
+**Date**: 25/11/2025  
 **Commit**: "Phase 1: Implement Hero class, hash map storage, and basic menu system"
 
 ### Tasks Completed
@@ -46,7 +46,7 @@
 ---
 
 ## Phase 3: Draft Recommendations (Completed)
-**Date**: [Your dates]  
+**Date**: 27/11/2025  
 **Commit**: "Phase 3: Implement Quick Sort and draft recommendation strategies"
 
 ### Tasks Completed
@@ -70,7 +70,7 @@
 ---
 
 ## Phase 4: Testing & Documentation (In Progress)
-**Date**: [Your dates]
+**Date**: ___________________
 
 ### Planned Tasks
 - [ ] Comprehensive edge case testing
