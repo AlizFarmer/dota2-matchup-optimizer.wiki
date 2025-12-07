@@ -96,3 +96,39 @@ classDiagram
 4. **Modularity**
    - Each component can be tested independently
    - Easy to modify one part without affecting others
+---
+
+## Testing Strategy
+
+The system design facilitates comprehensive testing through modular architecture:
+
+### Component Testing
+Each layer can be tested independently:
+
+**Data Layer Testing**:
+- Hero class instantiation
+- Counter relationship integrity
+- Hash map operations (O(1) validation)
+
+**Algorithm Layer Testing**:
+- Quick Sort performance (O(n log n) verification)
+- Linear search correctness
+- Graph traversal efficiency
+
+**Business Logic Testing**:
+- Strategy A: Counter most enemies
+- Strategy B: Counter strongest enemy
+- Input validation and error handling
+
+**Application Layer Testing**:
+- Menu navigation flow
+- User input handling
+- Display formatting
+
+### Test Results
+- ✅ 15 comprehensive test cases implemented
+- ✅ 100% pass rate achieved
+- ✅ Edge cases validated
+- ✅ Performance benchmarks met
+
+See [[Testing]] page for detailed results.
