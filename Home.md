@@ -26,6 +26,7 @@ Academic Year: 2024-2025
 - [[System Design]] - Architecture and class structure
 - [[Data Structures]] - Implementation details
 - [[Algorithm Analysis]] - Performance comparisons
+- [[Testing]] - Test cases and validation results
 - [[Development Log]] - Implementation timeline
 
 ## Repository Structure
@@ -36,6 +37,8 @@ dota2-matchup-optimizer/
 ├── main.py              # Main application + menu system
 ├── sorting.py           # Quick Sort implementation
 ├── draft_analyzer.py    # Recommendation algorithms
+├── TESTING.md           # Test documentation
+├── test_app.py          # Automated test suite
 └── README.md            # Project readme
 ```
 
